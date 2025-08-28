@@ -1,0 +1,7 @@
+my-app/
+bin/
+obj/
+*.user
+*.suo
+*.log
+.vscode/
