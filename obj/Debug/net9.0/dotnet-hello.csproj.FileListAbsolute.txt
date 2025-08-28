@@ -1,0 +1,14 @@
+/Users/zhuwenping/dotnet-hello/bin/Debug/net9.0/dotnet-hello
+/Users/zhuwenping/dotnet-hello/bin/Debug/net9.0/dotnet-hello.deps.json
+/Users/zhuwenping/dotnet-hello/bin/Debug/net9.0/dotnet-hello.runtimeconfig.json
+/Users/zhuwenping/dotnet-hello/bin/Debug/net9.0/dotnet-hello.dll
+/Users/zhuwenping/dotnet-hello/bin/Debug/net9.0/dotnet-hello.pdb
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.AssemblyInfoInputs.cache
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.AssemblyInfo.cs
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.csproj.CoreCompileInputs.cache
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.dll
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/refint/dotnet-hello.dll
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.pdb
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/dotnet-hello.genruntimeconfig.cache
+/Users/zhuwenping/dotnet-hello/obj/Debug/net9.0/ref/dotnet-hello.dll
